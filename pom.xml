@@ -12,6 +12,7 @@
         <module>Task1</module>
         <module>Task2</module>
         <module>Task3</module>
+        <module>Task4</module>
     </modules>
 
     <properties>
