@@ -1,0 +1,42 @@
+package course;
+
+public class CourseInfo {
+
+    private final Integer id;
+    private final String title;
+    private final String description;
+    private final String teacher;
+
+    public CourseInfo(Integer id, String title, String description, String teacher) {
+        this.id = id;
+        this.title = title;
+        this.description = description;
+        this.teacher = teacher;
+    }
+
+    public Integer getId() {
+        return id;
+    }
+
+    public String getTitle() {
+        return title;
+    }
+
+    public String getDescription() {
+        return description;
+    }
+
+    public String getTeacher() {
+        return teacher;
+    }
+
+    @Override
+    public String toString() {
+        return "CourseInfo{" +
+                "id=" + id +
+                ", title='" + title + '\'' +
+                ", description='" + description + '\'' +
+                ", teacher='" + teacher + '\'' +
+                '}';
+    }
+}
